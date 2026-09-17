@@ -1,0 +1,6 @@
+borrower_id,borrower_name,founded_year,credit_status,data_classification
+BOR-001,Northstar Compute,2019,review,NOTIONAL
+BOR-002,Redwood Tensor Cloud,2020,approved,NOTIONAL
+BOR-003,Keystone AI Systems,2021,review,NOTIONAL
+BOR-004,Blue Mesa Compute,2022,watch,NOTIONAL
+BOR-005,Harborline Accelerated Cloud,2023,approved,NOTIONAL

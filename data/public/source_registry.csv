@@ -1,0 +1,6 @@
+source_id,source_type,publisher,title,url,modeling_use,accessed_date,data_classification
+SRC-001,credit_agreement,SEC,CoreWeave GPU financing credit agreement,https://www.sec.gov/Archives/edgar/data/1769628/000176962825000033/coreweave30-ex101xtermlo.htm,"Serial-number reporting; deployment, invoicing, and payment conditions",2026-09-16,PUBLIC_REFERENCE
+SRC-002,financing_disclosure,SEC,Nebius secured debt financing,https://www.sec.gov/Archives/edgar/data/1513845/000110465926084452/tm2620683d1_ex99-1.htm,Financing backed by deployed GPU infrastructure and contracted cash flows,2026-09-16,PUBLIC_REFERENCE
+SRC-003,annual_report,SEC,Galaxy Helios financing disclosure,https://www.sec.gov/Archives/edgar/data/1859392/000185939226000041/glxy2025arsfinal.pdf,Loan-to-cost and debt-service coverage covenant examples,2026-09-16,PUBLIC_REFERENCE
+SRC-004,pricing_reference,AWS,EC2 Capacity Blocks pricing,https://aws.amazon.com/ec2/capacityblocks/pricing/,Public accelerator reservation price reference,2026-09-16,PUBLIC_REFERENCE
+SRC-005,benchmark_reference,MLCommons,MLPerf Training,https://mlcommons.org/benchmarks/training/,Public system-level AI performance benchmark reference,2026-09-16,PUBLIC_REFERENCE

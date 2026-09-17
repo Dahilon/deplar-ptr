@@ -1,0 +1,9 @@
+cluster_id,facility_id,gpu_model,claimed_gpu_count,serial_verified_count,healthy_gpu_count,customer_invoiced_count,deployment_status,data_classification
+CLU-001,FAC-001,H100,256,248,244,240,partial,NOTIONAL
+CLU-002,FAC-001,H200,128,128,126,126,complete,NOTIONAL
+CLU-003,FAC-002,H100,384,384,382,382,complete,NOTIONAL
+CLU-004,FAC-002,B200,192,192,188,188,complete,NOTIONAL
+CLU-005,FAC-003,H200,256,252,249,248,partial,NOTIONAL
+CLU-006,FAC-004,B200,320,160,148,0,construction,NOTIONAL
+CLU-007,FAC-005,H100,256,256,255,255,complete,NOTIONAL
+CLU-008,FAC-005,H200,128,128,128,128,complete,NOTIONAL

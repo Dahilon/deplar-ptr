@@ -1,0 +1,9 @@
+contract_id,cluster_id,customer_name,contracted_gpu_count,monthly_revenue_usd,start_date,end_date,status,data_classification
+CON-001,CLU-001,Meridian AI,256,537325.3,2026-07-01,2029-06-30,active,NOTIONAL
+CON-002,CLU-002,Civic Labs,128,274028.12,2026-07-01,2029-06-30,active,NOTIONAL
+CON-003,CLU-003,Forge Robotics,384,830629.05,2026-07-01,2029-06-30,active,NOTIONAL
+CON-004,CLU-004,Atlas Models,192,330599.14,2026-07-01,2029-06-30,active,NOTIONAL
+CON-005,CLU-005,Meridian AI,256,482104.08,2026-07-01,2029-06-30,active,NOTIONAL
+CON-006,CLU-006,Civic Labs,320,531811.94,2026-07-01,2029-06-30,pending_delivery,NOTIONAL
+CON-007,CLU-007,Forge Robotics,256,494837.6,2026-07-01,2029-06-30,active,NOTIONAL
+CON-008,CLU-008,Atlas Models,128,237558.19,2026-07-01,2029-06-30,active,NOTIONAL

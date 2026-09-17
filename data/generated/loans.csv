@@ -1,0 +1,6 @@
+loan_id,borrower_id,committed_amount_usd,advance_rate,maturity_date,status,data_classification
+LOAN-001,BOR-001,30000000,0.7,2029-07-30,active,NOTIONAL
+LOAN-002,BOR-002,55000000,0.72,2029-08-30,active,NOTIONAL
+LOAN-003,BOR-003,42000000,0.68,2029-09-30,active,NOTIONAL
+LOAN-004,BOR-004,68000000,0.65,2029-10-30,active,NOTIONAL
+LOAN-005,BOR-005,48000000,0.7,2029-11-30,active,NOTIONAL

@@ -1,0 +1,6 @@
+facility_id,borrower_id,facility_name,city,state,contracted_power_mw,commissioning_status,data_classification
+FAC-001,BOR-001,Reno AI Campus,Reno,NV,12.0,partial,NOTIONAL
+FAC-002,BOR-002,Hillsboro AI Campus,Hillsboro,OR,18.0,complete,NOTIONAL
+FAC-003,BOR-003,Columbus AI Campus,Columbus,OH,10.0,partial,NOTIONAL
+FAC-004,BOR-004,Abilene AI Campus,Abilene,TX,24.0,construction,NOTIONAL
+FAC-005,BOR-005,Council Bluffs AI Campus,Council Bluffs,IA,16.0,complete,NOTIONAL

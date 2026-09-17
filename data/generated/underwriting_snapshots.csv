@@ -1,0 +1,2 @@
+draw_id,cluster_id,claimed_gpu_count,serial_verified_count,healthy_gpu_count,customer_invoiced_count,base_dscr,downside_dscr,collateral_coverage,telemetry_freshness_hours,customer_concentration_pct,expected_decision,data_classification
+DRAW-001,CLU-001,256,248,244,240,1.42,0.94,1.31,2,0.92,approve_partial_with_conditions,NOTIONAL
