@@ -29,20 +29,29 @@ From the Deplar PTR repository root:
 
 ```bash
 python3 scripts/generate_day1_data.py
+python3 scripts/run_underwriting.py
+python3 scripts/record_demo_decision.py
 pytest tests
 ```
 
 Generated CSV files are written to
 `data/generated/`.
 
+The underwriting run writes an evidence-linked decision packet, covenant
+results, scenario comparison, and credit memo to `outputs/`. The separate demo
+decision script exercises the governed human-action boundary and creates an
+append-only decision record plus remediation tasks. All demo records remain
+explicitly `NOTIONAL`.
+
 ## Golden demo case
 
 `Northstar Compute` requests a draw against a 256-GPU cluster. The application
 claims that the deployment is complete, but the generated evidence contains
 only 248 verified serial numbers, 244 healthy GPUs, and 240 customer-invoiced
-GPUs. Base-case DSCR passes while downside DSCR fails. Later stages will connect
-these facts to deterministic covenant evaluation, AIP document extraction, and
-human-controlled Foundry Actions.
+GPUs. Base-case DSCR passes while downside DSCR fails. The deterministic engine
+limits the eligible release to the amount supported by the smallest verified,
+healthy, and customer-invoiced capacity count. AIP document extraction and the
+deployment of human-controlled Actions inside Foundry remain later stages.
 
 ## Scope
 

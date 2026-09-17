@@ -1,0 +1,20 @@
+{
+  "binding_capacity_count": 240,
+  "calculation_version": "1.0",
+  "cluster_id": "CLU-001",
+  "data_classification": "NOTIONAL",
+  "draw_id": "DRAW-001",
+  "eligible_draw_usd": 11250000.0,
+  "evaluated_at": "2026-09-15T16:00:00+00:00",
+  "evidence_issues": [],
+  "evidence_status": "complete",
+  "failed_blocking_rules": 3,
+  "failed_review_rules": 2,
+  "held_amount_usd": 750000.0,
+  "input_hash": "ec9c7c90fc6e2d3b5a4c29fcc7bd8c3180cdb31ac6cad65244e2d9fdbec12c02",
+  "loan_id": "LOAN-001",
+  "packet_id": "PKT-8F4881BFBBE7C64A",
+  "recommendation": "approve_partial_with_conditions",
+  "requested_amount_usd": 12000000.0,
+  "unknown_rules": 0
+}

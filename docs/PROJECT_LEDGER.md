@@ -16,7 +16,7 @@ story from becoming stronger than the actual product.
   GPU infrastructure.
 - **Initial decision:** Release, reduce, condition, escalate, or hold a draw.
 - **Repository target:** `Dahilon/deplar-ptr`
-- **Current phase:** Day 1 — auditable data and ontology foundation
+- **Current phase:** Day 1.1 — executable underwriting and governance foundation
 
 ## Evidence classification
 
@@ -73,6 +73,49 @@ approval or hold rather than a superficial green score.
 - Verified environment: Python 3.14.6, NumPy 2.4.4, pandas 3.0.2
 - Existing overdose project changed: no
 
+### Day 1.1 — Executable underwriting
+
+**Completed locally**
+
+- Added deterministic derivation of eight covenant metrics.
+- Added versioned rule evaluation with `PASS`, `FAIL`, and fail-closed `UNKNOWN`.
+- Linked capacity tests to evidence artifact identifiers.
+- Added required-evidence, malformed-evidence, missing-serial, and duplicate-
+  serial checks.
+- Calculated the eligible draw ceiling from the smallest serial-verified,
+  healthy, and customer-invoiced capacity count.
+- Created a hashed, immutable decision packet with a stable input fingerprint.
+- Added five deterministic scenarios: current, fully cured capacity, customer
+  loss, stale telemetry, and collateral-value shock.
+- Generated a credit memo that separates calculations, assumptions, and the
+  required human decision.
+- Added role-governed decision Actions: analysts cannot approve; underwriters
+  cannot exceed the calculated ceiling; only a credit committee can override,
+  and an override requires rationale and expiration.
+- Added an append-only notional decision log and linked remediation tasks.
+- Added an AIP extraction evaluation plan with accuracy and abstention gates.
+
+**Golden result**
+
+- Requested draw: $12,000,000
+- Binding productive capacity: 240 of 256 GPUs
+- Eligible ceiling: $11,250,000
+- Held amount: $750,000
+- Failed rules: serial verification, healthy capacity, customer-invoiced
+  capacity, downside DSCR, and customer concentration
+- Recommendation: partial approval with conditions
+- Remediation: serial reconciliation, equipment cure, and invoice reconciliation
+
+**Verification**
+
+- Deplar PTR tests: 14 passed
+- Existing PTR-Build-Now tests: 22 passed
+- Missing evidence test: holds with zero eligibility
+- Duplicate serial test: holds with zero eligibility
+- Missing metric test: returns `UNKNOWN` and holds
+- Unsupported operator test: returns `UNKNOWN` and holds
+- Role and override authorization tests: passed
+
 ## Decisions and rationale
 
 | Decision | Rationale | Revisit when |
@@ -86,18 +129,19 @@ approval or hold rather than a superficial green score.
 
 ## Known gaps
 
-1. No deterministic covenant evaluation engine yet.
-2. No eligible-draw calculation or decision audit trail yet.
-3. No real document ingestion, OCR, term extraction, or citation validation.
-4. No real telemetry connector, serial registry, customer invoice, or payment
+1. No real document ingestion, OCR, term extraction, or citation validation.
+2. No real telemetry connector, serial registry, customer invoice, or payment
    data.
-5. Thresholds are prototype assumptions, not lender-approved credit policy.
-6. No interviews proving the workflow matches an underwriter's actual process.
-7. No Foundry datasets, transforms, Ontology objects, Actions, or Workshop app
+3. Thresholds are prototype assumptions, not lender-approved credit policy.
+4. No interviews proving the workflow matches an underwriter's actual process.
+5. No Foundry datasets, transforms, Ontology objects, Actions, or Workshop app
    have been deployed for this new project yet.
-8. No security, permissions, lineage, or override-governance test has been run.
-9. No historical backtest against defaults, covenant breaches, or recoveries.
-10. “PTR” is a working brand element and needs a final expanded meaning and
+6. Local role and override rules are tested, but Foundry permissions and Action
+   submission criteria have not been deployed or tested.
+7. No historical backtest against defaults, covenant breaches, or recoveries.
+8. The eligible-draw formula is a transparent prototype policy, not a validated
+   borrowing-base methodology.
+9. “PTR” is a working brand element and needs a final expanded meaning and
     trademark/domain check before public launch.
 
 ## Day 1 improvement gate
@@ -120,11 +164,7 @@ Day 1 is improved only when all of the following are true:
 
 ### Day 1.1 — Make the foundation executable
 
-1. Implement the covenant evaluation engine.
-2. Calculate the eligible draw ceiling and recommended disposition.
-3. Generate rule-level exceptions and an immutable decision packet.
-4. Add adversarial tests for missing, stale, and contradictory evidence.
-5. Generate a concise underwriting memo from deterministic outputs.
+Completed locally. Deployment into Foundry remains outstanding.
 
 ### Day 2 — Real document workflow
 

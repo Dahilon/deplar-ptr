@@ -1,0 +1,4 @@
+task_id,draw_id,action_id,task,owner_role,due_date,status,data_classification
+TASK-DRAW-001-01,DRAW-001,ACT-A04D8D4F39845A96,Provide eight missing GPU serial records,borrower_operations,2026-09-22,open,NOTIONAL
+TASK-DRAW-001-02,DRAW-001,ACT-A04D8D4F39845A96,Restore or replace twelve GPUs below healthy capacity threshold,facility_operations,2026-09-22,open,NOTIONAL
+TASK-DRAW-001-03,DRAW-001,ACT-A04D8D4F39845A96,Reconcile sixteen GPUs not supported by customer invoices,borrower_finance,2026-09-22,open,NOTIONAL

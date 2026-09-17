@@ -22,6 +22,8 @@ exception, or hold the draw?
 | Underwriting Snapshot | `draw_id` | Point-in-time reconciled decision inputs |
 | Credit Decision | `decision_id` | Human-approved disposition of a draw |
 | Remediation Task | `task_id` | Work required to cure an exception |
+| Covenant Result | `covenant_id + packet_id` | Versioned rule outcome with evidence |
+| Decision Packet | `packet_id` | Immutable recommendation and input hash |
 
 ## Link types
 
@@ -37,6 +39,9 @@ Evidence Artifact SUPPORTS GPU Cluster
 Draw Request EVALUATED_BY Underwriting Snapshot
 Draw Request RESOLVED_BY Credit Decision
 Credit Decision CREATES Remediation Task
+Underwriting Snapshot PRODUCES Decision Packet
+Decision Packet CONTAINS Covenant Result
+Covenant Result SUPPORTED_BY Evidence Artifact
 ```
 
 ## Actions
@@ -49,6 +54,30 @@ Credit Decision CREATES Remediation Task
 | Accept exception | Covenant | Credit-committee role and expiration date |
 | Escalate | Draw Request | Assigned committee and meeting date |
 | Create remediation | Credit Decision | Owner, due date, linked failed requirement |
+
+## Role boundary
+
+| Role | Permitted behavior |
+|---|---|
+| Analyst | Prepare evidence and rerun calculations; cannot approve |
+| Underwriter | Accept a recommendation within the calculated ceiling |
+| Credit committee | Override with rationale, expiration, and compensating control |
+| Portfolio manager | Monitor decisions and remediation; cannot rewrite history |
+
+Decision packets are immutable. Actions append a new decision record rather
+than changing the calculated packet. Missing or malformed evidence produces an
+`UNKNOWN` result and a hold; it never defaults to a pass.
+
+## Workshop workflow
+
+1. **Review queue:** pending draws ordered by exception severity and amount.
+2. **Deal workspace:** requested amount, eligible ceiling, evidence conflicts,
+   covenant results, and linked asset records.
+3. **Scenario panel:** compare current, cured-capacity, customer-loss, stale-
+   telemetry, and collateral-shock states before committing.
+4. **Decision panel:** accept, modify within authority, request evidence,
+   escalate, or hold through an Action.
+5. **Post-decision:** display the append-only audit record and remediation work.
 
 ## AI boundary
 

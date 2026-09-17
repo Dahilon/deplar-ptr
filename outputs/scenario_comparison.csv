@@ -1,0 +1,6 @@
+scenario,requested_amount_usd,eligible_draw_usd,held_amount_usd,recommendation,failed_blocking_rules,failed_review_rules,data_classification
+current,12000000.0,11250000.0,750000.0,approve_partial_with_conditions,3,2,NOTIONAL
+all_capacity_verified,12000000.0,12000000.0,0.0,approve_partial_with_conditions,0,2,NOTIONAL
+customer_loss,12000000.0,9000000.0,3000000.0,approve_partial_with_conditions,3,2,NOTIONAL
+telemetry_stale,12000000.0,11250000.0,750000.0,approve_partial_with_conditions,4,2,NOTIONAL
+resale_value_shock,12000000.0,11250000.0,750000.0,approve_partial_with_conditions,4,2,NOTIONAL
