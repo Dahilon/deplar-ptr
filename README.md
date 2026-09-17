@@ -25,15 +25,15 @@ records contain only citations and factual modeling guidance.
 
 ## Generate the Day 1 portfolio
 
-From the repository root:
+From the Deplar PTR repository root:
 
 ```bash
-python3 machine_capacity_underwriter/scripts/generate_day1_data.py
-pytest machine_capacity_underwriter/tests
+python3 scripts/generate_day1_data.py
+pytest tests
 ```
 
 Generated CSV files are written to
-`machine_capacity_underwriter/data/generated/`.
+`data/generated/`.
 
 ## Golden demo case
 
